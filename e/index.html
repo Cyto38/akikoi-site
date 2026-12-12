@@ -51,7 +51,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Un objet t'a été prêté · Akikoi</title>
-  <meta name="description" content="Retrouve le résumé de ton emprunt : l'objet, qui te l'a prêté et la date de retour convenue.">
+  <meta name="description" content="Retrouve l'objet qu'on t'a prêté, qui te l'a prêté et la date de retour convenue.">
   <meta name="robots" content="noindex">
 
   <link rel="icon" href="/assets/logo.png">
@@ -255,7 +255,7 @@
             <ul class="e-benefices">
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>
-                <span data-t="dejaNote">Ton emprunt se note tout seul</span>
+                <span data-t="dejaNote">L'objet prêté se note tout seul</span>
               </li>
               <li id="benefice-rappel">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></svg>
@@ -277,15 +277,15 @@
                 </span>
               </a>
               <!-- Pas de referrer : l'emprunt se note en rouvrant ce lien (cf. README) -->
-              <p class="e-apres" data-t="apres">Après l'installation, rouvre ce lien : ton emprunt est déjà rempli.</p>
+              <p class="e-apres" data-t="apres">Après l'installation, rouvre ce lien : l'objet prêté est déjà rempli.</p>
             </div>
             <button type="button" id="garder" class="e-garder" data-t="garder">ou garde simplement cette page</button>
-            <p id="garde" class="e-garde" hidden data-t="garde">Ce lien contient tout le prêt : garde le message ou ajoute la page à tes favoris.</p>
+            <p id="garde" class="e-garde" hidden data-t="garde">Ce lien contient tout le détail de l'objet prêté : garde le message ou ajoute la page à tes favoris.</p>
             <p class="e-toi-aussi"><a id="toi-aussi" href="/" data-t="toiAussi">Toi aussi tu prêtes ? Note-le en 10 secondes.</a></p>
           </div>
         </div>
 
-        <p class="e-note" data-t="note">Cette page affiche le prêt tel qu'il a été partagé — elle ne sait pas s'il a été rendu.</p>
+        <p class="e-note" data-t="note">Cette page affiche l'objet prêté tel qu'il a été partagé — elle ne sait pas s'il a été rendu.</p>
       </section>
 
       <!-- État : lien illisible (payload présent mais non décodable) -->
@@ -298,7 +298,7 @@
       <!-- État : fragment absent -->
       <section id="etat-incomplet" class="e-carte e-carte-vide" hidden>
         <h1 data-t="incompletTitre">Ce lien est incomplet</h1>
-        <p data-t="incompletTexte">Il manque le résumé du prêt à la fin de l'adresse. Demande à la personne qui t'a prêté l'objet de te renvoyer le lien en entier.</p>
+        <p data-t="incompletTexte">Il manque le résumé de l'objet prêté à la fin de l'adresse. Demande à la personne qui t'a prêté l'objet de te renvoyer le lien en entier.</p>
         <p><a class="lien-decouvrir" href="/" data-t="decouvrir">Découvrir Akikoi</a></p>
       </section>
 
@@ -329,21 +329,21 @@
       retourPrevu: "Retour prévu",
       pretele: "Prêté le",
       avecApp: "Avec l'app",
-      dejaNote: "Ton emprunt se note tout seul",
+      dejaNote: "L'objet prêté se note tout seul",
       gratuit: "Gratuit, sans compte, tout reste sur ton téléphone",
       installer: "Installer Akikoi",
-      apres: "Après l'installation, rouvre ce lien : ton emprunt est déjà rempli.",
+      apres: "Après l'installation, rouvre ce lien : l'objet prêté est déjà rempli.",
       surPlay: "sur Google Play",
       surAppStore: "sur l'App Store",
       surStores: "sur l'App Store et Google Play",
       garder: "ou garde simplement cette page",
-      garde: "Ce lien contient tout le prêt : garde le message ou ajoute la page à tes favoris.",
+      garde: "Ce lien contient tout le détail de l'objet prêté : garde le message ou ajoute la page à tes favoris.",
       toiAussi: "Toi aussi tu prêtes ? Note-le en 10 secondes.",
-      note: "Cette page affiche le prêt tel qu'il a été partagé — elle ne sait pas s'il a été rendu.",
+      note: "Cette page affiche l'objet prêté tel qu'il a été partagé — elle ne sait pas s'il a été rendu.",
       illisibleTitre: "Ce lien est illisible",
       illisibleTexte: "Il a peut-être été coupé ou modifié en route. Demande à la personne qui t'a prêté l'objet de te le renvoyer.",
       incompletTitre: "Ce lien est incomplet",
-      incompletTexte: "Il manque le résumé du prêt à la fin de l'adresse. Demande à la personne qui t'a prêté l'objet de te renvoyer le lien en entier.",
+      incompletTexte: "Il manque le résumé de l'objet prêté à la fin de l'adresse. Demande à la personne qui t'a prêté l'objet de te renvoyer le lien en entier.",
       decouvrir: "Découvrir Akikoi",
       accueil: "/",
       titreIllisible: "Lien illisible · Akikoi",
