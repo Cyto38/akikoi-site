@@ -144,6 +144,11 @@ noté ».
 La lecture du referrer côté app (`lib/referrer` dans l'app) reste inoffensive : sans
 `e=` dans le referrer, elle ne propose rien.
 
+**Précision du 29/12/2026** : les liens vers les stores portent désormais une famille de
+provenance (« partage », « instagram », « guides »…), prise dans une liste fermée de
+`assets/stores.js` : `referrer=utm_source=…` sur Play, `ct=` sur l'App Store. La règle
+ci-dessus tient toujours : ni le `?src=` brut, ni le fragment, ni rien du prêt n'est transmis.
+
 ## Format du lien /o (objet proposé)
 Page d'un objet qu'on **propose** à ses contacts : `https://akikoi.fr/o#<payload>`
 (`o/index.html`). Même mécanique que `/e` — base64url d'un JSON compact versionné, lu
