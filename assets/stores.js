@@ -61,6 +61,12 @@
 
   // Les liens d'installation (data-store-link) vont droit au store de l'appareil
   function apply() {
+    // Les badges portent la source sur tous les appareils, chacun vers son store
+    var badges = document.querySelectorAll("a.store-badge");
+    for (var j = 0; j < badges.length; j++) {
+      if (badges[j].href.indexOf("apps.apple.com") > -1) badges[j].href = appStoreUrl;
+      else if (badges[j].href.indexOf("play.google.com") > -1) badges[j].href = playUrl;
+    }
     if (!store.url) return;
     var links = document.querySelectorAll("a[data-store-link]");
     for (var i = 0; i < links.length; i++) links[i].href = store.url;
